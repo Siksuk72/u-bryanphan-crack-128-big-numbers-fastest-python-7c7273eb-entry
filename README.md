@@ -1,5 +1,7 @@
 # Primorial Batch-GCD + Packed Pollard-Brent Factorer
 
+![make.fun](https://make.fun/badge/u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb.svg)
+
 Factors up to 128 integers below 2^62, fastest-first. `main.py` reads the
 only `.in` file in `$MAKEFUN_INPUT_DIR` (default `/input`) and writes the
 matching `.out` file in `$MAKEFUN_OUTPUT_DIR` (default `/output`), one line
